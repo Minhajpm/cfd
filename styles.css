@@ -1,0 +1,363 @@
+:root {
+  --bg: #f5f7fa;
+  --ink: #17202a;
+  --muted: #647282;
+  --panel: #ffffff;
+  --line: #d8e0e8;
+  --blue: #1b68d1;
+  --blue-dark: #134d9b;
+  --green: #188c5a;
+  --red: #c73333;
+  --amber: #b86b00;
+  --shadow: 0 12px 34px rgba(20, 33, 48, .10);
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+button, input, textarea { font: inherit; }
+button { cursor: pointer; }
+
+.login-screen {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background: linear-gradient(135deg, #eef5ff, #f8fbf6 55%, #fff8ec);
+}
+
+.login-panel {
+  width: min(520px, 100%);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+  padding: 30px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+h1, h2, h3, p { margin-top: 0; }
+
+h1 {
+  margin-bottom: 10px;
+  font-size: clamp(34px, 6vw, 58px);
+  line-height: 1;
+}
+
+h2 { font-size: 20px; }
+
+.lead {
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+label {
+  display: block;
+  margin: 18px 0 7px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+input, textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 12px;
+  background: #fbfdff;
+  color: var(--ink);
+}
+
+textarea {
+  min-height: 92px;
+  resize: vertical;
+}
+
+.btn {
+  min-height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--ink);
+  padding: 10px 14px;
+  font-weight: 700;
+}
+
+.btn.primary {
+  width: 100%;
+  margin-top: 16px;
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}
+
+.btn.primary:hover { background: var(--blue-dark); }
+.btn.danger { color: var(--red); }
+
+.form-message {
+  min-height: 20px;
+  margin: 12px 0 0;
+  color: var(--red);
+}
+
+.layout {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+  padding: 26px 0 42px;
+}
+
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 20px;
+}
+
+.student-chip, .toolbar {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.student-chip span {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--panel);
+  font-weight: 700;
+}
+
+.status-band, .panel, .week-card {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  box-shadow: var(--shadow);
+}
+
+.status-band {
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr);
+  gap: 18px;
+  align-items: center;
+  padding: 18px;
+  margin-bottom: 18px;
+}
+
+.status-band span {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 99px;
+  background: #e3eaf2;
+  overflow: hidden;
+}
+
+.progress div {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, var(--blue), var(--green));
+  transition: width .2s ease;
+}
+
+.learning-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.phase-title {
+  margin: 18px 0 2px;
+  color: var(--muted);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .12em;
+  text-transform: uppercase;
+}
+
+.week-card {
+  overflow: hidden;
+}
+
+.week-head {
+  display: grid;
+  grid-template-columns: 70px minmax(0, 1fr) auto;
+  gap: 14px;
+  align-items: center;
+  padding: 16px;
+}
+
+.week-id {
+  color: var(--blue);
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.week-title h2 { margin-bottom: 4px; }
+.week-title p { margin-bottom: 0; color: var(--muted); }
+
+.week-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.week-body {
+  display: none;
+  border-top: 1px solid var(--line);
+  padding: 16px;
+}
+
+.week-body.open { display: block; }
+
+.focus {
+  border-left: 4px solid var(--amber);
+  background: #fff8eb;
+  padding: 10px 12px;
+  color: #61400d;
+}
+
+.study-columns {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin: 16px 0;
+}
+
+ul {
+  margin: 0;
+  padding-left: 20px;
+  line-height: 1.5;
+}
+
+.resource-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.resource-list a {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 7px 10px;
+  color: var(--blue);
+  text-decoration: none;
+  background: #f9fbfd;
+}
+
+.note-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 140px;
+  gap: 10px;
+  align-items: start;
+}
+
+.complete {
+  background: #eaf8f1;
+  border-color: #9ed8bb;
+  color: var(--green);
+}
+
+.admin-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(260px, .8fr);
+  gap: 18px;
+  margin-bottom: 18px;
+}
+
+.panel { padding: 18px; }
+
+.table {
+  display: grid;
+  gap: 8px;
+}
+
+.student-row {
+  display: grid;
+  grid-template-columns: 1.2fr .7fr .7fr .9fr;
+  gap: 10px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: #fbfdff;
+}
+
+.student-row small, .activity-list small {
+  color: var(--muted);
+}
+
+.metric-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.metric {
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 14px;
+  background: #fbfdff;
+}
+
+.metric b {
+  display: block;
+  font-size: 30px;
+  color: var(--blue);
+}
+
+.activity-list {
+  display: grid;
+  gap: 8px;
+  max-height: 420px;
+  overflow: auto;
+}
+
+.event {
+  border-bottom: 1px solid var(--line);
+  padding: 8px 0;
+}
+
+@media (max-width: 850px) {
+  .site-header, .status-band, .admin-grid, .study-columns, .note-row {
+    grid-template-columns: 1fr;
+  }
+
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .week-head {
+    grid-template-columns: 56px minmax(0, 1fr);
+  }
+
+  .week-actions {
+    grid-column: 1 / -1;
+  }
+
+  .student-row {
+    grid-template-columns: 1fr;
+  }
+}

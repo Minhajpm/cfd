@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANSYS Learning Monitor</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="layout admin-layout">
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">Server Monitor</p>
+        <h1>Student Activity</h1>
+      </div>
+      <div class="toolbar">
+        <button class="btn" id="refreshBtn" type="button">Refresh</button>
+        <button class="btn danger" id="resetBtn" type="button">Reset Data</button>
+      </div>
+    </header>
+
+    <section class="admin-grid">
+      <div class="panel">
+        <h2>Active Learners</h2>
+        <div class="table" id="studentTable"></div>
+      </div>
+      <div class="panel">
+        <h2>Summary</h2>
+        <div class="metric-grid" id="metrics"></div>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Recent Activity</h2>
+      <div class="activity-list" id="events"></div>
+    </section>
+  </main>
+
+  <script src="/admin.js"></script>
+</body>
+</html>

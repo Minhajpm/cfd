@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ANSYS CFD Learning</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="login-screen" id="loginScreen">
+    <form class="login-panel" id="loginForm">
+      <p class="eyebrow">Team CFD Training</p>
+      <h1>ANSYS Learning Roadmap</h1>
+      <p class="lead">Enter your name to start the guided CFD learning path. Only one active login is allowed for the same name.</p>
+      <label for="studentName">Student name</label>
+      <input id="studentName" autocomplete="name" maxlength="60" required placeholder="Enter your full name">
+      <button class="btn primary" type="submit">Start Learning</button>
+      <p class="form-message" id="loginMessage"></p>
+    </form>
+  </div>
+
+  <main class="layout" id="app" hidden>
+    <header class="site-header">
+      <div>
+        <p class="eyebrow">ANSYS CFD Roadmap</p>
+        <h1>Learn, Practice, Submit</h1>
+      </div>
+      <div class="student-chip">
+        <span id="activeName"></span>
+        <button class="btn" id="logoutBtn" type="button">Log Out</button>
+      </div>
+    </header>
+
+    <section class="status-band">
+      <div>
+        <strong id="progressText">0 of 6 weeks complete</strong>
+        <span>Complete each week after finishing its tasks.</span>
+      </div>
+      <div class="progress"><div id="progressFill"></div></div>
+    </section>
+
+    <section class="learning-grid" id="weeks"></section>
+  </main>
+
+  <script src="/student.js"></script>
+</body>
+</html>

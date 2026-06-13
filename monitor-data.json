@@ -1,0 +1,73 @@
+{
+  "sessions": {
+    "7d50c198-14bb-47d2-b1fb-c3a1837ac81e": {
+      "id": "7d50c198-14bb-47d2-b1fb-c3a1837ac81e",
+      "name": "minhaj",
+      "active": true,
+      "startedAt": 1781348516324,
+      "lastSeen": 1781348516324,
+      "opened": [],
+      "done": [],
+      "clicks": 0,
+      "notes": {}
+    },
+    "9a7c990d-831e-41d8-ba0d-3b602da5337e": {
+      "id": "9a7c990d-831e-41d8-ba0d-3b602da5337e",
+      "name": "minhajj",
+      "active": true,
+      "startedAt": 1781348525372,
+      "lastSeen": 1781348602950,
+      "opened": [],
+      "done": [],
+      "clicks": 0,
+      "notes": {}
+    }
+  },
+  "events": [
+    {
+      "id": "1607998d-f26d-415e-be7b-dc44cc9ca2a7",
+      "sessionId": "9a7c990d-831e-41d8-ba0d-3b602da5337e",
+      "name": "minhajj",
+      "type": "heartbeat",
+      "label": "student page active",
+      "weekId": "",
+      "ts": 1781348602950
+    },
+    {
+      "id": "b5707813-530a-4342-80ff-51468fbe325e",
+      "sessionId": "9a7c990d-831e-41d8-ba0d-3b602da5337e",
+      "name": "minhajj",
+      "type": "heartbeat",
+      "label": "student page active",
+      "weekId": "",
+      "ts": 1781348572960
+    },
+    {
+      "id": "fac11052-dd42-4624-bee0-6f177b3de085",
+      "sessionId": "9a7c990d-831e-41d8-ba0d-3b602da5337e",
+      "name": "minhajj",
+      "type": "heartbeat",
+      "label": "student page active",
+      "weekId": "",
+      "ts": 1781348542263
+    },
+    {
+      "id": "6b06716f-968d-4dd7-9c51-e2f115df5c54",
+      "sessionId": "9a7c990d-831e-41d8-ba0d-3b602da5337e",
+      "name": "minhajj",
+      "type": "login",
+      "label": "logged in",
+      "weekId": "",
+      "ts": 1781348525372
+    },
+    {
+      "id": "10a03761-d4f7-464f-81f5-430e0b41e823",
+      "sessionId": "7d50c198-14bb-47d2-b1fb-c3a1837ac81e",
+      "name": "minhaj",
+      "type": "login",
+      "label": "logged in",
+      "weekId": "",
+      "ts": 1781348516324
+    }
+  ]
+}
